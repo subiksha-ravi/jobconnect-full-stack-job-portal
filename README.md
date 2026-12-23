@@ -1,13 +1,15 @@
-# JobConnect – Full Stack Job Portal 💼
+# JobConnect – Full Stack Job Portal Application
 
-JobConnect is a Full Stack Job Portal Application that connects employers and job seekers. Employers can post and manage job opportunities, while job seekers can search for jobs, apply, and track their applications.
+JobConnect is a full-stack job portal application developed using **Java Spring Boot, React JS, and MySQL**.
+
+The application provides separate functionalities for employers and job seekers. Employers can post and manage job opportunities, while job seekers can search for jobs, apply with a cover letter, save jobs, and track their applications.
 
 ## Technologies Used
 
 ### Frontend
 - React JS
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - Vite
 - React Router
@@ -22,11 +24,12 @@ JobConnect is a Full Stack Job Portal Application that connects employers and jo
 ### Database
 - MySQL
 
-### Tools
+### Development Tools
 - Visual Studio Code
 - Eclipse IDE
 - XAMPP
 - Git and GitHub
+- Postman
 
 ## Features
 
@@ -56,13 +59,13 @@ JobConnect is a Full Stack Job Portal Application that connects employers and jo
 ## Screenshots
 
 ### 1. Home Page
-![Home](screenshots/home.png)
+![Home Page](screenshots/home.png)
 
 ### 2. Find Jobs
 ![Find Jobs](screenshots/find-job.png)
 
 ### 3. Employer Registration
-![Employer Register](screenshots/employer-register.png)
+![Employer Registration](screenshots/employer-register.png)
 
 ### 4. Employer Login
 ![Employer Login](screenshots/employer-login.png)
@@ -95,7 +98,7 @@ JobConnect is a Full Stack Job Portal Application that connects employers and jo
 ![Saved Jobs](screenshots/saved-jobs.png)
 
 ### 14. Apply for Job
-![Apply Job](screenshots/apply-job.png)
+![Apply for Job](screenshots/apply-job.png)
 
 ### 15. Update Profile
 ![Update Profile](screenshots/update-profile.png)
@@ -103,23 +106,27 @@ JobConnect is a Full Stack Job Portal Application that connects employers and jo
 ## Project Structure
 
 ```text
-JobConnect/
+jobconnect-full-stack-job-portal/
 │
 ├── backend/
 │   ├── src/
+│   │   ├── main/
+│   │   └── test/
 │   ├── pom.xml
-│   └── ...
+│   ├── mvnw
+│   └── mvnw.cmd
 │
 ├── frontend/
-│   ├── src/
 │   ├── public/
+│   ├── src/
+│   │   ├── pages/
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   └── App.css
 │   ├── package.json
-│   └── ...
+│   └── vite.config.js
 │
 ├── screenshots/
-│   ├── home.png
-│   ├── find-job.png
-│   └── ...
 │
 └── README.md
 ```
@@ -127,30 +134,37 @@ JobConnect/
 ## How to Run the Project
 
 ### 1. Database Setup
-- Start Apache and MySQL using XAMPP.
-- Open phpMyAdmin.
-- Create a database named `job_portal`.
+
+1. Start Apache and MySQL using XAMPP.
+2. Open phpMyAdmin.
+3. Create a database named `job_portal`.
 
 ### 2. Run Backend
-- Open the backend project in Eclipse.
-- Configure the MySQL connection in `application.properties`.
-- Run the Spring Boot application.
-- Backend URL: `http://localhost:8081`
+
+1. Open the `backend` folder in Eclipse IDE.
+2. Configure the MySQL connection in `src/main/resources/application.properties`.
+3. Run the Spring Boot application.
+
+Backend URL: `http://localhost:8081`
 
 ### 3. Run Frontend
-- Open the frontend folder in VS Code.
-- Open the terminal and run:
+
+1. Open the `frontend` folder in Visual Studio Code.
+2. Open the terminal.
+3. Run the following commands:
 
 ```bash
 npm install
 npm run dev
 ```
 
-- Frontend URL: `http://localhost:5173`
+Frontend URL: `http://localhost:5173`
 
 ## Project Objective
 
-The objective of JobConnect is to provide a simple platform where employers can publish job opportunities and job seekers can find and apply for suitable jobs.
+The objective of JobConnect is to develop a user-friendly job portal that connects employers and job seekers through a simple online platform.
+
+It helps employers manage recruitment activities and enables job seekers to discover suitable career opportunities.
 
 ## Developed By
 
@@ -158,7 +172,9 @@ The objective of JobConnect is to provide a simple platform where employers can 
 
 Full Stack Development Project
 
-**GitHub:** https://github.com/subiksha-ravi
+GitHub: [subiksha-ravi](https://github.com/subiksha-ravi)
+
+Project Repository: [JobConnect – Full Stack Job Portal](https://github.com/subiksha-ravi/jobconnect-full-stack-job-portal)
 
 ---
 
